@@ -370,8 +370,11 @@ def week_page(w, c, avail, book, depth, staff):
         # the submission form (hw.submit_url): a large button at the end of the assignment
         go = (f'<a class="submit" href="{esc(hw["submit_url"])}" target="_blank" rel="noopener">{ICON["pencil"]}'
               f'<span><b>{esc(hw.get("submit_label", "להגשת המטלה"))}</b><small>טופס ההגשה של שבוע {n}</small></span><i>←</i></a>' if hw.get("submit_url") else "")
+        # optional secondary link under the submit button (hw.extra_url), e.g. an anonymous survey
+        ex = (f'<a class="submit alt" href="{esc(hw["extra_url"])}" target="_blank" rel="noopener">{ICON["link"]}'
+              f'<span><b>{esc(hw.get("extra_label", ""))}</b><small>{esc(hw.get("extra_note", ""))}</small></span><i>←</i></a>' if hw.get("extra_url") else "")
         hw_html = (f'<div class="hw"><b class="ht">{esc(hw["title"])}</b>{ctx}{dl}<div class="hwb">{body}</div>'
-                   + "".join(f'<p class="sm">{esc(p)}</p>' for p in hw.get("submit", [])) + due + go + "</div>")
+                   + "".join(f'<p class="sm">{esc(p)}</p>' for p in hw.get("submit", [])) + due + go + ex + "</div>")
 
     prev_n = next((m for m in sorted(avail, reverse=True) if m < n), None)
     next_n = next((m for m in sorted(avail) if m > n), None)
