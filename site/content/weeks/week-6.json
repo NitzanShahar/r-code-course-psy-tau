@@ -13,7 +13,12 @@
   "deck": {
     "title": "מצגת שבוע 6",
     "note": "7 שקפים · נפתחת בדפדפן",
-    "url": "decks/W6.html"
+    "url": "decks/W6.html",
+    "recording": {
+      "title": "הקלטה של המצגת",
+      "note": "הסבר על המצגת · 18 דקות",
+      "url": "files/recordings/W6-deck.mp4"
+    }
   },
   "videos": [],
   "units": [
