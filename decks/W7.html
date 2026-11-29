@@ -363,8 +363,27 @@ analysis.R<br>analysis_new.R<br>analysis_new_FINAL.R<br>analysis_FINAL_2.R
 </div>
 </div>
 </section>
-<section id="שלושה-מושגים" class="slide level2">
-<h2>שלושה מושגים</h2>
+<section id="git-ו-github" class="slide level2">
+<h2>Git ו-GitHub</h2>
+<div class="cards">
+<div class="card code">
+<h3>
+Git
+</h3>
+<p>התוכנה שמנהלת את הגרסאות במחשב שלנו.</p>
+<p>פותחה ב-2005 בידי לינוס טורוואלדס, יוצר לינוקס.</p>
+</div>
+<div class="card r">
+<h3>
+GitHub
+</h3>
+<p>אתר שמאחסן את הפרויקטים ברשת, ומאפשר לשתף אותם בלינק.</p>
+<p>אתר דומה: GitLab.</p>
+</div>
+</div>
+</section>
+<section id="מושגי-יסוד" class="slide level2">
+<h2>מושגי יסוד</h2>
 <div class="cards">
 <div class="card r">
 <h3 class="ltr">
@@ -376,13 +395,17 @@ repository
 <h3 class="ltr">
 commit
 </h3>
-<p>“צילום מצב”: שמירה של הקוד כרגע, עם הערה קצרה שמסבירה מה שונה.</p>
+<p>שמירה של גרסה, עם הערה קצרה על מה שונה.</p>
 </div>
-<div class="card r">
-<h3 class="ltr">
-push
+<div class="card">
+<h3>
+בין המחשב ל-GitHub
 </h3>
-<p>העלאת ה-commits מהמחשב שלנו אל GitHub.</p>
+<ul>
+<li><span class="ltr">clone</span> — הורדת repository למחשב</li>
+<li><span class="ltr">push</span> — העלאה ל-GitHub</li>
+<li><span class="ltr">pull</span> — משיכת עדכונים</li>
+</ul>
 </div>
 </div>
 </section>
@@ -417,16 +440,19 @@ push
 עובדים עם GitHub Desktop
 </p>
 <p>
-התקנה והתחברות לחשבון GitHub
+פתיחת חשבון באתר GitHub
 </p>
 <p>
-יצירת repository על התיקייה שלנו
+יצירת repository חדש, ציבורי
 </p>
 <p>
-כתיבת הערה ו-commit
+התקנת האפליקציה ו-clone לתיקייה במחשב
 </p>
 <p>
-העלאה ל-GitHub (Publish / Push)
+העתקת הקוד, ו-commit עם הערה
+</p>
+<p>
+push, ובדיקה שהפרויקט מופיע באתר
 </p>
 </div>
 <div class="board">
@@ -436,8 +462,8 @@ push
 </div>
 </div>
 </section>
-<section id="הערות-טובות-וקובץ-readme" class="slide level2">
-<h2>הערות טובות, וקובץ README</h2>
+<section id="הערות-טובות-ו-.gitignore" class="slide level2">
+<h2>הערות טובות ו-.gitignore</h2>
 <div class="cards">
 <div class="card code">
 <h3>
@@ -450,9 +476,9 @@ Add descriptive statistics
 </div>
 <div class="card r">
 <h3 class="ltr">
-readme.md
+.gitignore
 </h3>
-<p>קובץ טקסט שמוצג בעמוד הראשי של הפרויקט: מה זה, ולמה.</p>
+<p>קובץ שמפרט קבצים שלא רוצים להעלות, למשל נתונים אישיים או כבדים.</p>
 </div>
 </div>
 </section>
@@ -467,6 +493,7 @@ readme.md
 <li>push, ובדיקה שה-repository ציבורי.</li>
 <li>קובץ readme.md עם הסבר קצר על הקורס.</li>
 </ol>
+<p><strong>עזרה:</strong> מתרגל ה-AI מלווה צעד אחר צעד.</p>
 <p><strong>הגשה:</strong> לינק ל-repository הציבורי, שכולל את שני ה-commits.</p>
 <p class="due">
 להגשה עד יום ראשון, 13.12.2026, בשעה 12:00
