@@ -28,70 +28,6 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    pre > code.sourceCode { white-space: pre; position: relative; }
-    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-    pre > code.sourceCode > span:empty { height: 1.2em; }
-    .sourceCode { overflow: visible; }
-    code.sourceCode > span { color: inherit; text-decoration: inherit; }
-    div.sourceCode { margin: 1em 0; }
-    pre.sourceCode { margin: 0; }
-    @media screen {
-    div.sourceCode { overflow: auto; }
-    }
-    @media print {
-    pre > code.sourceCode { white-space: pre-wrap; }
-    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-    }
-    pre.numberSource code
-      { counter-reset: source-line 0; }
-    pre.numberSource code > span
-      { position: relative; left: -4em; counter-increment: source-line; }
-    pre.numberSource code > span > a:first-child::before
-      { content: counter(source-line);
-        position: relative; left: -1em; text-align: right; vertical-align: baseline;
-        border: none; display: inline-block;
-        -webkit-touch-callout: none; -webkit-user-select: none;
-        -khtml-user-select: none; -moz-user-select: none;
-        -ms-user-select: none; user-select: none;
-        padding: 0 4px; width: 4em;
-      }
-    pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-    div.sourceCode
-      { color: #24292e;  }
-    @media screen {
-    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-    }
-    code span { color: #24292e; } /* Normal */
-    code span.al { color: #ff5555; font-weight: bold; } /* Alert */
-    code span.an { color: #6a737d; } /* Annotation */
-    code span.at { color: #d73a49; } /* Attribute */
-    code span.bn { color: #005cc5; } /* BaseN */
-    code span.bu { color: #d73a49; } /* BuiltIn */
-    code span.cf { color: #d73a49; } /* ControlFlow */
-    code span.ch { color: #032f62; } /* Char */
-    code span.cn { color: #005cc5; } /* Constant */
-    code span.co { color: #6a737d; } /* Comment */
-    code span.cv { color: #6a737d; } /* CommentVar */
-    code span.do { color: #6a737d; } /* Documentation */
-    code span.dt { color: #d73a49; } /* DataType */
-    code span.dv { color: #005cc5; } /* DecVal */
-    code span.er { color: #ff5555; text-decoration: underline; } /* Error */
-    code span.ex { color: #d73a49; font-weight: bold; } /* Extension */
-    code span.fl { color: #005cc5; } /* Float */
-    code span.fu { color: #6f42c1; } /* Function */
-    code span.im { color: #032f62; } /* Import */
-    code span.in { color: #6a737d; } /* Information */
-    code span.kw { color: #d73a49; } /* Keyword */
-    code span.op { color: #24292e; } /* Operator */
-    code span.ot { color: #6f42c1; } /* Other */
-    code span.pp { color: #d73a49; } /* Preprocessor */
-    code span.re { color: #6a737d; } /* RegionMarker */
-    code span.sc { color: #005cc5; } /* SpecialChar */
-    code span.ss { color: #032f62; } /* SpecialString */
-    code span.st { color: #032f62; } /* String */
-    code span.va { color: #e36209; } /* Variable */
-    code span.vs { color: #032f62; } /* VerbatimString */
-    code span.wa { color: #ff5555; } /* Warning */
   </style>
   <link rel="stylesheet" href="_libs/revealjs/dist/theme/quarto.css" id="theme">
   <link href="_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -400,111 +336,140 @@
 <p class="nh">
 שבוע 7 · חומר הלימוד
 </p>
-<p>השבוע נלמד כיצד לנהל גרסאות בזמן כתיבת קוד.</p>
-<p>ניהול גרסאות הוא כלי שמאפשר לצמצם את הטעויות שמצטברות בזמן כתיבת קוד, מאפשר שיתוף יעיל יותר של הקוד עם הסביבה שלנו, ומאפשר להתקדם בכתיבה בצורה מקבילה ולא בהכרח סידרתית.</p>
+<p>השבוע נלמד לשמור את הקוד שלנו בצורה מסודרת, עם היסטוריה, ולשתף אותו בקלות.</p>
+<p>הכלי שנשתמש בו נקרא <strong>GitHub</strong>. אין צורך להכיר אותו מראש. נתחיל מאפס.</p>
 </div>
 </section>
-<section id="ניהול-גרסאות-1" class="slide level2">
-<h2>ניהול גרסאות</h2>
+<section id="למה-צריך-את-זה" class="slide level2">
+<h2>למה צריך את זה?</h2>
 <div class="cards">
 <div class="card code">
 <h3>
-האתגרים
+בלי ניהול גרסאות
 </h3>
-<ul>
-<li>מניעת כפילויות</li>
-<li>שמירה על היסטוריה נגישה</li>
-<li>ריוויו יעיל</li>
-<li>כתיבה שיתופית</li>
-</ul>
+<p class="ltr">
+analysis.R<br>analysis_new.R<br>analysis_new_FINAL.R<br>analysis_FINAL_2.R
+</p>
 </div>
 <div class="card r">
 <h3>
-הפתרונות הקיימים היום
+עם ניהול גרסאות
 </h3>
 <ul>
-<li>שימוש ב-version control</li>
-<li>האתרים הנפוצים: GitHub / GitLab ודומיהם</li>
+<li>קובץ אחד, והיסטוריה של כל שינוי</li>
+<li>אפשר לחזור לכל גרסה קודמת</li>
+<li>אפשר לשתף את הקוד בלינק</li>
 </ul>
 </div>
 </div>
 </section>
-<section id="ניהול-גרסאות-2" class="slide level2">
-<h2>ניהול גרסאות</h2>
+<section id="שלושה-מושגים" class="slide level2">
+<h2>שלושה מושגים</h2>
 <div class="cards">
 <div class="card r">
-<h3>
-מושגים בסיסיים
+<h3 class="ltr">
+repository
 </h3>
-<ul>
-<li><span class="ltr">repository</span></li>
-<li><span class="ltr">commit · staging</span></li>
-<li><span class="ltr">push / pull</span></li>
-<li><span class="ltr">.gitignore</span></li>
-</ul>
+<p>תיקייה של פרויקט, שהיסטוריית השינויים שלה נשמרת.</p>
+</div>
+<div class="card r">
+<h3 class="ltr">
+commit
+</h3>
+<p>“צילום מצב”: שמירה של הקוד כרגע, עם הערה קצרה שמסבירה מה שונה.</p>
+</div>
+<div class="card r">
+<h3 class="ltr">
+push
+</h3>
+<p>העלאת ה-commits מהמחשב שלנו אל GitHub.</p>
+</div>
+</div>
+</section>
+<section id="התהליך" class="slide level2">
+<h2>התהליך</h2>
+<div class="cards">
+<div class="card">
+<h3>
+1 · עורכים
+</h3>
+<p>כותבים או משנים קוד בתיקיית הפרויקט.</p>
 </div>
 <div class="card">
 <h3>
-מושגים מתקדמים יותר
+2 · Commit
 </h3>
-<p>רלוונטיים אם יש עוד אנשים איתכם על הפרויקט:</p>
-<ul>
-<li><span class="ltr">branching</span></li>
-<li><span class="ltr">merging</span></li>
-<li><span class="ltr">pull request</span></li>
-</ul>
+<p>שומרים גרסה, ומוסיפים הערה.</p>
+</div>
+<div class="card">
+<h3>
+3 · Push
+</h3>
+<p>מעלים ל-GitHub, והפרויקט מופיע ברשת.</p>
 </div>
 </div>
 </section>
-<section id="ניהול-גרסאות-3" class="slide level2">
-<h2>ניהול גרסאות</h2>
+<section id="github-desktop" class="slide level2">
+<h2>GitHub Desktop</h2>
 <div class="tb">
 <div class="tbox">
 <p class="th">
-עבודה בגיטהאב
+עובדים עם GitHub Desktop
 </p>
 <p>
-GitHub Desktop (מומלץ למתחילים / משתמשים „קלים״)
+התקנה והתחברות לחשבון GitHub
 </p>
 <p>
-RStudio: לשונית Git
+יצירת repository על התיקייה שלנו
 </p>
 <p>
-עבודה מתוך הטרמינל
+כתיבת הערה ו-commit
+</p>
+<p>
+העלאה ל-GitHub (Publish / Push)
 </p>
 </div>
 <div class="board">
-<div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># the same steps, from the terminal</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/<span class="op">&lt;</span>user<span class="op">&gt;</span>/<span class="op">&lt;</span>repository<span class="op">&gt;</span>.git</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> add analysis.R</span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Add descriptive statistics"</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> push</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> pull</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p>
+&nbsp;
+</p>
 </div>
 </div>
 </section>
-<section id="רשימת-יחידות-הלימוד" class="slide level2">
-<h2>רשימת יחידות הלימוד</h2>
-<div class="tbox" style="max-width:70%;margin:0 auto;font-size:.72em">
-<p class="th">
-עבודה בממשק
+<section id="הערות-טובות-וקובץ-readme" class="slide level2">
+<h2>הערות טובות, וקובץ README</h2>
+<div class="cards">
+<div class="card code">
+<h3>
+הערת commit
+</h3>
+<p>קצרה ועניינית:</p>
+<p class="ltr">
+Add descriptive statistics
 </p>
-<p>
-ניהול גרסאות (Version control) — עקרונות בסיסיים ויתרונות
-</p>
-<p>
-עבודה עם Git או מערכות ניהול גרסאות אחרות
-</p>
-<p>
-היכרות עם סביבת פיתוח משולבת (IDE)
-</p>
-<p>
-שימוש נכון ב-AI לכתיבת קוד
-</p>
-<p>
-קוד review
+</div>
+<div class="card r">
+<h3 class="ltr">
+readme.md
+</h3>
+<p>קובץ טקסט שמוצג בעמוד הראשי של הפרויקט: מה זה, ולמה.</p>
+</div>
+</div>
+</section>
+<section id="מטלה-שבועית" class="slide level2">
+<h2>מטלה שבועית</h2>
+<div class="hwbox">
+<p><strong>המטלה השבועית (שבוע 7)</strong> — מנהלים פרויקט ב-GitHub.</p>
+<ol type="1">
+<li>תיקייה לפרויקט, ובה קובץ הקוד משבוע 1.</li>
+<li>commit ראשון.</li>
+<li>עריכת הקוד לפי מה שלמדנו מאז, ו-commit שני.</li>
+<li>push, ובדיקה שה-repository ציבורי.</li>
+<li>קובץ readme.md עם הסבר קצר על הקורס.</li>
+</ol>
+<p><strong>הגשה:</strong> לינק ל-repository הציבורי, שכולל את שני ה-commits.</p>
+<p class="due">
+להגשה עד יום ראשון, 13.12.2026, בשעה 12:00
 </p>
 </div>
 </section>
