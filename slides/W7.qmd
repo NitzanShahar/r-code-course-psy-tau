@@ -13,21 +13,15 @@ course-week: "שבוע 7"
 הכלי שנשתמש בו נקרא **GitHub**. אין צורך להכיר אותו מראש. נתחיל מאפס.
 :::
 
-## למה צריך את זה?
+## למה צריך ניהול גרסאות?
 
 ::: {.cards}
-::: {.card .code}
-<h3>בלי ניהול גרסאות</h3>
-
-<p class="ltr">analysis.R<br>analysis_new.R<br>analysis_new_FINAL.R<br>analysis_FINAL_2.R</p>
-:::
-
 ::: {.card .r}
-<h3>עם ניהול גרסאות</h3>
-
-- קובץ אחד, והיסטוריה של כל שינוי
+- שומרים היסטוריה של כל שינוי בקוד
 - אפשר לחזור לכל גרסה קודמת
-- אפשר לשתף את הקוד בלינק
+- פחות טעויות, ובלי עשרות גרסאות של אותו קובץ
+- קל לשתף את הקוד עם אחרים, בלינק
+- אפשר לעבוד על אותו פרויקט במקביל
 :::
 :::
 
@@ -53,7 +47,7 @@ course-week: "שבוע 7"
 
 ## מושגי יסוד
 
-::: {.cards}
+::: {.cards style="grid-template-columns:1fr"}
 ::: {.card .r}
 <h3 class="ltr">repository</h3>
 
@@ -77,42 +71,15 @@ course-week: "שבוע 7"
 
 ## התהליך
 
-::: {.cards}
-::: {.card}
-<h3>1 · עורכים</h3>
+<div style="display:flex;flex-direction:column;gap:.35em;max-width:80%;margin:.4em auto 0">
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline"><b>1</b><b class="ltr">עורכים</b><span>— כותבים או משנים קוד בתיקיית הפרויקט</span></div>
+<div style="text-align:center;font-size:1.1em;color:var(--unit);line-height:1">↓</div>
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline"><b>2</b><b class="ltr">Commit</b><span>— שומרים גרסה, ומוסיפים הערה</span></div>
+<div style="text-align:center;font-size:1.1em;color:var(--unit);line-height:1">↓</div>
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline"><b>3</b><b class="ltr">Push</b><span>— מעלים ל-GitHub, והפרויקט מופיע ברשת</span></div>
+</div>
 
-כותבים או משנים קוד בתיקיית הפרויקט.
-:::
-
-::: {.card}
-<h3>2 · Commit</h3>
-
-שומרים גרסה, ומוסיפים הערה.
-:::
-
-::: {.card}
-<h3>3 · Push</h3>
-
-מעלים ל-GitHub, והפרויקט מופיע ברשת.
-:::
-:::
-
-## GitHub Desktop
-
-::: {.tb}
-::: {.tbox}
-<p class="th">עובדים עם GitHub Desktop</p>
-<p>פתיחת חשבון באתר GitHub</p>
-<p>יצירת repository חדש, ציבורי</p>
-<p>התקנת האפליקציה ו-clone לתיקייה במחשב</p>
-<p>העתקת הקוד, ו-commit עם הערה</p>
-<p>push, ובדיקה שהפרויקט מופיע באתר</p>
-:::
-
-::: {.board}
-<p>&nbsp;</p>
-:::
-:::
+<p style="text-align:center;margin-top:1em;font-size:.8em">את כל השלבים נעשה עם האפליקציה <b class="ltr">GitHub Desktop</b></p>
 
 ## הערות טובות ו-.gitignore
 

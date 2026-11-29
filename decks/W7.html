@@ -340,25 +340,16 @@
 <p>הכלי שנשתמש בו נקרא <strong>GitHub</strong>. אין צורך להכיר אותו מראש. נתחיל מאפס.</p>
 </div>
 </section>
-<section id="למה-צריך-את-זה" class="slide level2">
-<h2>למה צריך את זה?</h2>
+<section id="למה-צריך-ניהול-גרסאות" class="slide level2">
+<h2>למה צריך ניהול גרסאות?</h2>
 <div class="cards">
-<div class="card code">
-<h3>
-בלי ניהול גרסאות
-</h3>
-<p class="ltr">
-analysis.R<br>analysis_new.R<br>analysis_new_FINAL.R<br>analysis_FINAL_2.R
-</p>
-</div>
 <div class="card r">
-<h3>
-עם ניהול גרסאות
-</h3>
 <ul>
-<li>קובץ אחד, והיסטוריה של כל שינוי</li>
+<li>שומרים היסטוריה של כל שינוי בקוד</li>
 <li>אפשר לחזור לכל גרסה קודמת</li>
-<li>אפשר לשתף את הקוד בלינק</li>
+<li>פחות טעויות, ובלי עשרות גרסאות של אותו קובץ</li>
+<li>קל לשתף את הקוד עם אחרים, בלינק</li>
+<li>אפשר לעבוד על אותו פרויקט במקביל</li>
 </ul>
 </div>
 </div>
@@ -384,7 +375,7 @@ GitHub
 </section>
 <section id="מושגי-יסוד" class="slide level2">
 <h2>מושגי יסוד</h2>
-<div class="cards">
+<div class="cards" style="grid-template-columns:1fr">
 <div class="card r">
 <h3 class="ltr">
 repository
@@ -411,56 +402,26 @@ commit
 </section>
 <section id="התהליך" class="slide level2">
 <h2>התהליך</h2>
-<div class="cards">
-<div class="card">
-<h3>
-1 · עורכים
-</h3>
-<p>כותבים או משנים קוד בתיקיית הפרויקט.</p>
+<div style="display:flex;flex-direction:column;gap:.35em;max-width:80%;margin:.4em auto 0">
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline">
+<b>1</b><b class="ltr">עורכים</b><span>— כותבים או משנים קוד בתיקיית הפרויקט</span>
 </div>
-<div class="card">
-<h3>
-2 · Commit
-</h3>
-<p>שומרים גרסה, ומוסיפים הערה.</p>
+<div style="text-align:center;font-size:1.1em;color:var(--unit);line-height:1">
+↓
 </div>
-<div class="card">
-<h3>
-3 · Push
-</h3>
-<p>מעלים ל-GitHub, והפרויקט מופיע ברשת.</p>
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline">
+<b>2</b><b class="ltr">Commit</b><span>— שומרים גרסה, ומוסיפים הערה</span>
+</div>
+<div style="text-align:center;font-size:1.1em;color:var(--unit);line-height:1">
+↓
+</div>
+<div style="background:var(--unit);color:#fff;border-radius:999px;padding:.35em 1.2em;font-size:1em;display:flex;gap:.8em;align-items:baseline">
+<b>3</b><b class="ltr">Push</b><span>— מעלים ל-GitHub, והפרויקט מופיע ברשת</span>
 </div>
 </div>
-</section>
-<section id="github-desktop" class="slide level2">
-<h2>GitHub Desktop</h2>
-<div class="tb">
-<div class="tbox">
-<p class="th">
-עובדים עם GitHub Desktop
+<p style="text-align:center;margin-top:1em;font-size:.8em">
+את כל השלבים נעשה עם האפליקציה <b class="ltr">GitHub Desktop</b>
 </p>
-<p>
-פתיחת חשבון באתר GitHub
-</p>
-<p>
-יצירת repository חדש, ציבורי
-</p>
-<p>
-התקנת האפליקציה ו-clone לתיקייה במחשב
-</p>
-<p>
-העתקת הקוד, ו-commit עם הערה
-</p>
-<p>
-push, ובדיקה שהפרויקט מופיע באתר
-</p>
-</div>
-<div class="board">
-<p>
-&nbsp;
-</p>
-</div>
-</div>
 </section>
 <section id="הערות-טובות-ו-.gitignore" class="slide level2">
 <h2>הערות טובות ו-.gitignore</h2>
